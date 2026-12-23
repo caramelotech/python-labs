@@ -91,4 +91,4 @@ Conhece um recurso excelente que não está aqui?
 3. Adicione seguindo o formato existente
 4. Envie um Pull Request
 
-Veja o [Guia de Contribuição](https://github.com/caramelotech/python-labs/blob/main/.github/CONTRIBUTING.md) para mais detalhes.
+Veja o [Guia de Contribuição](https://github.com/caramelotech/.github/blob/main/.github/CONTRIBUTING.md) para mais detalhes.
